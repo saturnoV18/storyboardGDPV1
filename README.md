@@ -1,6 +1,9 @@
 # storyboardGDPV1
 Genero: Romance
 
+## Breafing historia
+Rumi e Ishoka se encuentran en la flor de la vida y se encuentran frente a unos grandes desafíos de la vida del estudiante, la universidad, un romance adolescente de dos jóvenes japoneses que son amigos de la infancia, Rumi e Ishoka, que están hartos del trabajo de las clases y quieren más tiempo para ellos mismos.
+
 ## Characters
 Chico:
 - Nombre: Isoka Watari  わたりいそか
@@ -141,3 +144,4 @@ Cae en cima del prota y sus caras quedan muy cerca casualmente
 
 ## Concept art
 <img src="characters/chika_nobg.png">
+<img src="characters/isoka.png">
